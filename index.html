@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TeamUp - Practice Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>⚾ TeamUp</h1>
+    <p class="tagline">Plan practices. Track attendance. Stay connected.</p>
+
+    <!-- 🔗 Add Rebecca's X account link -->
+    <p style="text-align:center; margin-top:10px;">
+      <a href="https://x.com/Rebecca_liu2028" target="_blank" style="color:#1DA1F2; text-decoration:none;">
+        🐦 Follow @Rebecca_liu2028 on X
+      </a>
+    </p>
+
+    <div class="form-section">
+      <h2>Add Practice</h2>
+      <input type="date" id="dateInput" />
+      <input type="time" id="timeInput" />
+      <input type="text" id="locationInput" placeholder="Location" />
+      <button id="addBtn">Add Practice</button>
+    </div>
+
+    <div class="list-section">
+      <h2>Upcoming Practices</h2>
+      <ul id="practiceList"></ul>
+    </div>
+
+    <div class="attendance-section">
+      <h2>Team Attendance</h2>
+      <input type="text" id="playerName" placeholder="Your name" />
+      <select id="attendance">
+        <option value="Yes">✅ Yes, I'll be there</option>
+        <option value="No">❌ Can't make it</option>
+      </select>
+      <button id="attendBtn">Submit</button>
+      <ul id="attendanceList"></ul>
+    </div>
+
+    <footer>
+      <p>Made with 💻 by Rebecca Liu | Hack Club Parthenon 2025</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
